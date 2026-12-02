@@ -15,7 +15,7 @@
 
 I study at the Faculty of Computers & Information, Helwan National University. I like building small, complete things: a model that ships with an interface, a database with real security in it, a page that loads fast and looks nice.
 
-<sub>طالبة علوم حاسب في جامعة حلوان الأهلية. بحب أبني المشروع كامل: من الداتا، للموديل، للواجهة اللي الناس تستخدمها.</sub>
+
 
 ---
 
